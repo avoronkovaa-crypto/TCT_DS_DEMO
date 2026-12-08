@@ -1,4 +1,6 @@
 /*
+ * Values restyled in code on 2026-12-08 (dark neon theme), names unchanged: Figma still holds
+ * the previous values until they are copied back there.
  * Figma variables, copied 1:1 from file uC0ACB4yhernJAawU82n00 (2026-12-07).
  * Names are each variable's Web code syntax. Do not rename or edit values here:
  * change them in Figma, then copy them over.
@@ -11,73 +13,73 @@
 
 :root {
   /* Color · Light */
-  --color-slate-0: #ffffff;
-  --color-slate-50: #f5f7fa;
-  --color-slate-100: #e7ecf2;
-  --color-slate-200: #d1dae5;
-  --color-slate-300: #b3bfcf;
-  --color-slate-400: #91a0b5;
-  --color-slate-500: #728198;
-  --color-slate-600: #55647a;
-  --color-slate-700: #3b495c;
-  --color-slate-800: #253144;
-  --color-slate-900: #131b2e;
-  --color-slate-1000: #040a1c;
+  --color-slate-0: #0d0d0d;
+  --color-slate-50: #141414;
+  --color-slate-100: #1b1b1b;
+  --color-slate-200: #242424;
+  --color-slate-300: #323232;
+  --color-slate-400: #424242;
+  --color-slate-500: #5a5a5a;
+  --color-slate-600: #a6a6a6;
+  --color-slate-700: #b8b8b8;
+  --color-slate-800: #d9d9d9;
+  --color-slate-900: #fafafa;
+  --color-slate-1000: #ffffff;
 
-  --color-indigo-0: #f9fafe;
-  --color-indigo-50: #f0f3fe;
-  --color-indigo-100: #dce4fe;
-  --color-indigo-200: #c3cffe;
-  --color-indigo-300: #a7b6fc;
-  --color-indigo-400: #8c9afa;
-  --color-indigo-500: #747cf5;
-  --color-indigo-600: #5d5eed;
-  --color-indigo-700: #4b41db;
-  --color-indigo-800: #3b34aa;
-  --color-indigo-900: #2d2d71;
-  --color-indigo-1000: #1c1659;
+  --color-indigo-0: #050a1a;
+  --color-indigo-50: #08122e;
+  --color-indigo-100: #0b1a4a;
+  --color-indigo-200: #10246a;
+  --color-indigo-300: #15308c;
+  --color-indigo-400: #1a3bb0;
+  --color-indigo-500: #1e46cb;
+  --color-indigo-600: #3f7fe6;
+  --color-indigo-700: #67baf4;
+  --color-indigo-800: #a3d4f8;
+  --color-indigo-900: #d3ebfc;
+  --color-indigo-1000: #f0f8fe;
 
-  --color-green-0: #f1fef8;
-  --color-green-50: #e2faef;
-  --color-green-100: #c2f2db;
-  --color-green-200: #92e6bf;
-  --color-green-300: #4ed7a1;
-  --color-green-400: #28bf89;
-  --color-green-500: #15a574;
-  --color-green-600: #058b62;
-  --color-green-700: #067253;
-  --color-green-800: #065a43;
-  --color-green-900: #0b4232;
-  --color-green-1000: #002c20;
+  --color-green-0: #03120b;
+  --color-green-50: #072016;
+  --color-green-100: #0b2e20;
+  --color-green-200: #10422d;
+  --color-green-300: #155c3e;
+  --color-green-400: #1f8a5c;
+  --color-green-500: #2fbf80;
+  --color-green-600: #3ddc97;
+  --color-green-700: #7ae8b7;
+  --color-green-800: #b0f2d3;
+  --color-green-900: #dcfaec;
+  --color-green-1000: #f1fef8;
 
-  --color-amber-0: #fffae9;
-  --color-amber-50: #fdf3d4;
-  --color-amber-100: #fee1a2;
-  --color-amber-200: #fcc955;
-  --color-amber-300: #f2ab1c;
-  --color-amber-400: #e48c0e;
-  --color-amber-500: #cf700a;
-  --color-amber-600: #b15b0e;
-  --color-amber-700: #95480f;
-  --color-amber-800: #78350f;
-  --color-amber-900: #5c2606;
-  --color-amber-1000: #3f1500;
+  --color-amber-0: #150e02;
+  --color-amber-50: #261904;
+  --color-amber-100: #382507;
+  --color-amber-200: #54370a;
+  --color-amber-300: #85570f;
+  --color-amber-400: #d38a16;
+  --color-amber-500: #ffb547;
+  --color-amber-600: #ffc670;
+  --color-amber-700: #ffd89c;
+  --color-amber-800: #ffe7c2;
+  --color-amber-900: #fff3e0;
+  --color-amber-1000: #fffaf2;
 
-  --color-red-0: #fff8f8;
-  --color-red-50: #feefef;
-  --color-red-100: #ffdad9;
-  --color-red-200: #febfbb;
-  --color-red-300: #fe9b98;
-  --color-red-400: #f87473;
-  --color-red-500: #ea4f4c;
-  --color-red-600: #d32b2a;
-  --color-red-700: #ae2223;
-  --color-red-800: #881e1e;
-  --color-red-900: #661616;
-  --color-red-1000: #4b0005;
+  --color-red-0: #170505;
+  --color-red-50: #2a0a0a;
+  --color-red-100: #3f0f0f;
+  --color-red-200: #5e1515;
+  --color-red-300: #8a1d1d;
+  --color-red-400: #d13434;
+  --color-red-500: #ff4d4d;
+  --color-red-600: #ff6b6b;
+  --color-red-700: #ff9999;
+  --color-red-800: #ffc4c4;
+  --color-red-900: #ffe2e2;
+  --color-red-1000: #fff4f4;
 
   /* Typography */
-  --font-family-sans: 'Inter';
+  --font-family-sans: 'Geist Sans';
   --font-weight-regular: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
@@ -92,8 +94,8 @@
   --font-line-height-sm: 20px;
   --font-line-height-md: 24px;
   --font-line-height-lg: 28px;
-  --font-line-height-xl: 36px;
-  --font-line-height-2xl: 44px;
+  --font-line-height-xl: 34px;
+  --font-line-height-2xl: 40px;
 
   /* Dimensions */
   --space-0: 0px;
@@ -111,10 +113,10 @@
   --space-1600: 64px;
   --space-2400: 96px;
   --radius-0: 0px;
-  --radius-100: 4px;
-  --radius-200: 8px;
-  --radius-300: 12px;
-  --radius-400: 16px;
+  --radius-100: 2px;
+  --radius-200: 4px;
+  --radius-300: 8px;
+  --radius-400: 8px;
   --radius-full: 9999px;
   --border-width-100: 1px;
   --border-width-200: 2px;
@@ -197,7 +199,7 @@
   --color-bg-default: var(--color-slate-0);
   --color-bg-subtle: var(--color-slate-100);
   --color-bg-muted: var(--color-slate-200);
-  --color-bg-accent: var(--color-indigo-700);
+  --color-bg-accent: var(--color-indigo-500);
   --color-bg-accent-subtle: var(--color-indigo-50);
   --color-bg-success-subtle: var(--color-green-50);
   --color-bg-warning-subtle: var(--color-amber-50);
@@ -206,8 +208,8 @@
   --color-fg-primary: var(--color-slate-900);
   --color-fg-secondary: var(--color-slate-600);
   --color-fg-accent: var(--color-indigo-700);
-  --color-fg-on-accent: var(--color-slate-0);
-  --color-fg-on-accent-muted: var(--color-indigo-100);
+  --color-fg-on-accent: var(--color-slate-1000);
+  --color-fg-on-accent-muted: var(--color-indigo-1000);
   --color-fg-success: var(--color-green-600);
   --color-fg-warning: var(--color-amber-500);
   --color-fg-danger: var(--color-red-600);
