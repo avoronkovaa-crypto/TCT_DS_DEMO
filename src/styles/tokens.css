@@ -1,0 +1,220 @@
+/*
+ * Figma variables, copied 1:1 from file uC0ACB4yhernJAawU82n00 (2026-12-07).
+ * Names are each variable's Web code syntax. Do not rename or edit values here:
+ * change them in Figma, then copy them over.
+ */
+
+/* Only Figma colors exist: removes Tailwind's default palette. */
+@theme {
+  --color-*: initial;
+}
+
+:root {
+  /* Color · Light */
+  --color-slate-0: #ffffff;
+  --color-slate-50: #f5f7fa;
+  --color-slate-100: #e7ecf2;
+  --color-slate-200: #d1dae5;
+  --color-slate-300: #b3bfcf;
+  --color-slate-400: #91a0b5;
+  --color-slate-500: #728198;
+  --color-slate-600: #55647a;
+  --color-slate-700: #3b495c;
+  --color-slate-800: #253144;
+  --color-slate-900: #131b2e;
+  --color-slate-1000: #040a1c;
+
+  --color-indigo-0: #f9fafe;
+  --color-indigo-50: #f0f3fe;
+  --color-indigo-100: #dce4fe;
+  --color-indigo-200: #c3cffe;
+  --color-indigo-300: #a7b6fc;
+  --color-indigo-400: #8c9afa;
+  --color-indigo-500: #747cf5;
+  --color-indigo-600: #5d5eed;
+  --color-indigo-700: #4b41db;
+  --color-indigo-800: #3b34aa;
+  --color-indigo-900: #2d2d71;
+  --color-indigo-1000: #1c1659;
+
+  --color-green-0: #f1fef8;
+  --color-green-50: #e2faef;
+  --color-green-100: #c2f2db;
+  --color-green-200: #92e6bf;
+  --color-green-300: #4ed7a1;
+  --color-green-400: #28bf89;
+  --color-green-500: #15a574;
+  --color-green-600: #058b62;
+  --color-green-700: #067253;
+  --color-green-800: #065a43;
+  --color-green-900: #0b4232;
+  --color-green-1000: #002c20;
+
+  --color-amber-0: #fffae9;
+  --color-amber-50: #fdf3d4;
+  --color-amber-100: #fee1a2;
+  --color-amber-200: #fcc955;
+  --color-amber-300: #f2ab1c;
+  --color-amber-400: #e48c0e;
+  --color-amber-500: #cf700a;
+  --color-amber-600: #b15b0e;
+  --color-amber-700: #95480f;
+  --color-amber-800: #78350f;
+  --color-amber-900: #5c2606;
+  --color-amber-1000: #3f1500;
+
+  --color-red-0: #fff8f8;
+  --color-red-50: #feefef;
+  --color-red-100: #ffdad9;
+  --color-red-200: #febfbb;
+  --color-red-300: #fe9b98;
+  --color-red-400: #f87473;
+  --color-red-500: #ea4f4c;
+  --color-red-600: #d32b2a;
+  --color-red-700: #ae2223;
+  --color-red-800: #881e1e;
+  --color-red-900: #661616;
+  --color-red-1000: #4b0005;
+
+  /* Typography */
+  --font-family-sans: 'Inter';
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 28px;
+  --font-size-2xl: 36px;
+  --font-line-height-xs: 16px;
+  --font-line-height-sm: 20px;
+  --font-line-height-md: 24px;
+  --font-line-height-lg: 28px;
+  --font-line-height-xl: 36px;
+  --font-line-height-2xl: 44px;
+
+  /* Dimensions */
+  --space-0: 0px;
+  --space-50: 2px;
+  --space-100: 4px;
+  --space-150: 6px;
+  --space-200: 8px;
+  --space-300: 12px;
+  --space-400: 16px;
+  --space-500: 20px;
+  --space-600: 24px;
+  --space-800: 32px;
+  --space-1000: 40px;
+  --space-1200: 48px;
+  --space-1600: 64px;
+  --space-2400: 96px;
+  --radius-0: 0px;
+  --radius-100: 4px;
+  --radius-200: 8px;
+  --radius-300: 12px;
+  --radius-400: 16px;
+  --radius-full: 9999px;
+  --border-width-100: 1px;
+  --border-width-200: 2px;
+}
+
+[data-theme='dark'] {
+  /* Color · Dark */
+  --color-slate-0: #0b1020;
+  --color-slate-50: #111a2b;
+  --color-slate-100: #192438;
+  --color-slate-200: #25334a;
+  --color-slate-300: #71839e;
+  --color-slate-400: #8394ad;
+  --color-slate-500: #99a9bf;
+  --color-slate-600: #adbcd0;
+  --color-slate-700: #c1cdde;
+  --color-slate-800: #d5dfeb;
+  --color-slate-900: #e7edf5;
+  --color-slate-1000: #f7faff;
+
+  --color-indigo-0: #141339;
+  --color-indigo-50: #1e1d48;
+  --color-indigo-100: #2c295f;
+  --color-indigo-200: #3e3980;
+  --color-indigo-300: #5753a7;
+  --color-indigo-400: #766fd4;
+  --color-indigo-500: #98a7ff;
+  --color-indigo-600: #aab8ff;
+  --color-indigo-700: #bdc9ff;
+  --color-indigo-800: #d2daff;
+  --color-indigo-900: #e6eaff;
+  --color-indigo-1000: #f5f6ff;
+
+  --color-green-0: #082117;
+  --color-green-50: #0d2b20;
+  --color-green-100: #103a29;
+  --color-green-200: #164d36;
+  --color-green-300: #1e6648;
+  --color-green-400: #33865f;
+  --color-green-500: #6bdbac;
+  --color-green-600: #82e5ba;
+  --color-green-700: #a3edcc;
+  --color-green-800: #bff3dd;
+  --color-green-900: #d9f8ec;
+  --color-green-1000: #effdf7;
+
+  --color-amber-0: #261a0a;
+  --color-amber-50: #32220c;
+  --color-amber-100: #442e0d;
+  --color-amber-200: #5b3e10;
+  --color-amber-300: #805819;
+  --color-amber-400: #f0bb63;
+  --color-amber-500: #f5c87d;
+  --color-amber-600: #f7d498;
+  --color-amber-700: #f9dfaf;
+  --color-amber-800: #fbe9c5;
+  --color-amber-900: #fcf1db;
+  --color-amber-1000: #fff9eb;
+
+  --color-red-0: #281116;
+  --color-red-50: #36171c;
+  --color-red-100: #491d22;
+  --color-red-200: #61262d;
+  --color-red-300: #81343d;
+  --color-red-400: #b04c56;
+  --color-red-500: #ff9c98;
+  --color-red-600: #ffafae;
+  --color-red-700: #ffc5c2;
+  --color-red-800: #ffdbd9;
+  --color-red-900: #ffe9e8;
+  --color-red-1000: #fff5f4;
+}
+
+/*
+ * Semantic / Color (2026-12-08): aliases of the primitives above. Use these in the UI.
+ * An alias resolves where it is declared, so a Dark subtree needs its own copy.
+ */
+:root,
+[data-theme='dark'] {
+  --color-bg-default: var(--color-slate-0);
+  --color-bg-subtle: var(--color-slate-100);
+  --color-bg-muted: var(--color-slate-200);
+  --color-bg-accent: var(--color-indigo-700);
+  --color-bg-accent-subtle: var(--color-indigo-50);
+  --color-bg-success-subtle: var(--color-green-50);
+  --color-bg-warning-subtle: var(--color-amber-50);
+  --color-bg-danger-subtle: var(--color-red-50);
+
+  --color-fg-primary: var(--color-slate-900);
+  --color-fg-secondary: var(--color-slate-600);
+  --color-fg-accent: var(--color-indigo-700);
+  --color-fg-on-accent: var(--color-slate-0);
+  --color-fg-on-accent-muted: var(--color-indigo-100);
+  --color-fg-success: var(--color-green-600);
+  --color-fg-warning: var(--color-amber-500);
+  --color-fg-danger: var(--color-red-600);
+  --color-fg-neutral: var(--color-slate-700);
+
+  --color-border-default: var(--color-slate-300);
+  --color-border-selected: var(--color-indigo-700);
+  --color-border-focus: var(--color-indigo-600);
+  --color-border-danger: var(--color-red-600);
+}

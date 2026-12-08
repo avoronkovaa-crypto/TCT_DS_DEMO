@@ -1,0 +1,265 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+/* Figma text styles, one utility each: "Heading/H1" -> type-heading-h1 */
+@utility type-display-large {
+  font-size: var(--font-size-2xl);
+  line-height: var(--font-line-height-2xl);
+  font-weight: var(--font-weight-bold);
+}
+@utility type-display-medium {
+  font-size: var(--font-size-xl);
+  line-height: var(--font-line-height-xl);
+  font-weight: var(--font-weight-bold);
+}
+@utility type-heading-h1 {
+  font-size: var(--font-size-xl);
+  line-height: var(--font-line-height-xl);
+  font-weight: var(--font-weight-bold);
+}
+@utility type-heading-h2 {
+  font-size: var(--font-size-lg);
+  line-height: var(--font-line-height-lg);
+  font-weight: var(--font-weight-semibold);
+}
+@utility type-heading-h3 {
+  font-size: var(--font-size-md);
+  line-height: var(--font-line-height-md);
+  font-weight: var(--font-weight-semibold);
+}
+@utility type-body-large {
+  font-size: var(--font-size-md);
+  line-height: var(--font-line-height-md);
+  font-weight: var(--font-weight-regular);
+}
+@utility type-body-regular {
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+  font-weight: var(--font-weight-regular);
+}
+@utility type-body-medium {
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+  font-weight: var(--font-weight-medium);
+}
+@utility type-body-semibold {
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+  font-weight: var(--font-weight-semibold);
+}
+@utility type-label-medium {
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+  font-weight: var(--font-weight-semibold);
+}
+@utility type-label-small {
+  font-size: var(--font-size-xs);
+  line-height: var(--font-line-height-xs);
+  font-weight: var(--font-weight-medium);
+}
+@utility type-label-small-strong {
+  font-size: var(--font-size-xs);
+  line-height: var(--font-line-height-xs);
+  font-weight: var(--font-weight-semibold);
+}
+@utility type-caption-regular {
+  font-size: var(--font-size-xs);
+  line-height: var(--font-line-height-xs);
+  font-weight: var(--font-weight-regular);
+}
+
+/* The bordered panel every screen uses */
+@utility card {
+  border: var(--border-width-100) solid var(--color-border-default);
+  border-radius: var(--radius-300);
+  background: var(--color-bg-default);
+}
+
+/*
+ * Figma pickers: a native <select>. Browsers with customizable selects draw the Figma
+ * option list; the others keep the same closed field and show their own menu.
+ */
+@layer components {
+  .picker {
+    appearance: none;
+    width: 100%;
+    min-height: 40px;
+    padding: var(--space-200) var(--space-1000) var(--space-200) var(--space-300);
+    border: var(--border-width-100) solid var(--color-border-default);
+    border-radius: var(--radius-200);
+    background: var(--color-bg-default);
+    cursor: pointer;
+  }
+  .picker:is(:focus-within, :open) {
+    border: var(--border-width-200) solid var(--color-border-focus);
+    outline: none;
+  }
+
+  @supports (appearance: base-select) {
+    .picker,
+    .picker::picker(select) {
+      appearance: base-select;
+    }
+    .picker::picker-icon,
+    .picker option::checkmark {
+      display: none;
+    }
+    .picker::picker(select) {
+      width: anchor-size(width);
+      /* Open below, as drawn, whenever it fits (the default picks the roomier side). */
+      position-try-order: normal;
+      /* Gap to the field. Flipping above it swaps the two values. */
+      margin-block: var(--space-200) 0;
+      padding: var(--space-200);
+      border: var(--border-width-100) solid var(--color-border-default);
+      border-radius: var(--radius-200);
+      background: var(--color-bg-default);
+      color: var(--color-fg-primary);
+    }
+    .picker option {
+      min-height: 0;
+      padding: var(--space-200) var(--space-300);
+      border-radius: var(--radius-200);
+      cursor: pointer;
+    }
+    .picker option + option {
+      margin-top: var(--space-50);
+    }
+    /* Hover is not drawn in Figma. */
+    .picker option:hover {
+      background: var(--color-bg-subtle);
+    }
+    .picker option:checked {
+      background: var(--color-bg-accent-subtle);
+      color: var(--color-fg-accent);
+      font-weight: var(--font-weight-semibold);
+    }
+  }
+}
+
+/* The Figma skeleton timeline plays once so static dashboard data stays visible. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(.mileage-chart-value, .mileage-chart-placeholder) { --chart-column: 0; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(2) { --chart-column: 1; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(3) { --chart-column: 2; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(4) { --chart-column: 3; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(5) { --chart-column: 4; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(6) { --chart-column: 5; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(7) { --chart-column: 6; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(8) { --chart-column: 7; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(9) { --chart-column: 8; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(10) { --chart-column: 9; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(11) { --chart-column: 10; }
+  :is(.mileage-chart-value, .mileage-chart-placeholder):nth-child(12) { --chart-column: 11; }
+
+  .mileage-chart-value,
+  .mileage-chart-placeholder {
+    animation: mileage-chart-reveal 310ms ease-in-out both;
+    animation-delay: calc(910ms + 25ms * var(--chart-column));
+  }
+
+  .mileage-chart-placeholder { animation-direction: reverse; }
+
+  .mileage-chart-sheen {
+    position: relative;
+    background: var(--color-bg-muted);
+  }
+
+  .mileage-chart-sheen::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: var(--color-bg-subtle);
+    animation: mileage-chart-pulse 300ms ease-in-out both;
+    animation-delay: calc(30ms + 55ms * var(--chart-column));
+  }
+
+  @keyframes mileage-chart-reveal {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes mileage-chart-pulse {
+    0%, 100% { opacity: 0; }
+    53.333% { opacity: 0.92; }
+  }
+}
+
+/*
+ * Landing page motion (#/landing), after graphicalui.com: the hero rises in, the
+ * highlighted words pop when they change, sections rise and the preview grows as
+ * they scroll into view, and the card ribbon fans out then floats. Without motion
+ * (or without scroll timelines) everything is simply shown.
+ */
+@property --landing-spread {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes landing-rise {
+    from { opacity: 0; translate: 0 var(--space-600); }
+  }
+  @keyframes landing-swap {
+    from { opacity: 0; translate: 0 0.4em; }
+  }
+  @keyframes landing-pop {
+    from { opacity: 0; scale: 0.4; rotate: -30deg; }
+  }
+  @keyframes landing-fade {
+    from { opacity: 0; }
+  }
+  @keyframes landing-zoom {
+    from { opacity: 0.4; scale: 0.9; }
+  }
+  @keyframes landing-fan {
+    from { --landing-spread: 0; }
+  }
+  @keyframes landing-float {
+    50% { transform: translateY(calc(var(--space-200) * -1)); }
+  }
+
+  .landing-rise {
+    animation: landing-rise 700ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation-delay: calc(var(--rise, 0) * 90ms);
+  }
+  .landing-swap { animation: landing-swap 300ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .landing-pop { animation: landing-pop 500ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+  .landing-fade { animation: landing-fade 400ms ease-out both; }
+  .landing-float {
+    animation: landing-float 5s ease-in-out infinite;
+    animation-delay: calc(var(--i) * 400ms);
+  }
+
+  @supports (animation-timeline: view()) {
+    .landing-reveal {
+      animation: landing-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+    .landing-zoom {
+      animation: landing-zoom linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 45%;
+    }
+    .landing-fan {
+      animation: landing-fan linear both;
+      /* The ribbon closes the page, so it fans out over the last 300px of page scroll
+         (about the ribbon and footer height, so while its cards are on screen) and is
+         fully open at the bottom. */
+      animation-timeline: scroll(root);
+      animation-range: calc(100% - 300px) 100%;
+    }
+  }
+}
+
+@layer base {
+  body {
+    font-family: var(--font-family-sans), sans-serif;
+    background: var(--color-bg-default);
+    color: var(--color-fg-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+}
