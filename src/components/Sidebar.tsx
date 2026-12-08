@@ -38,10 +38,10 @@ function SidebarItem({ label, icon, currentIcon, href, current }: Item & { curre
     <a
       href={href}
       aria-current={isCurrent ? 'page' : undefined}
-      className={`flex w-full items-center gap-[var(--space-300)] rounded-[var(--radius-200)] px-[var(--space-300)] py-[var(--space-200)] ${
+      className={`nav-item flex w-full items-center gap-[var(--space-300)] rounded-[var(--radius-200)] px-[var(--space-300)] py-[var(--space-200)] ${
         isCurrent
           ? 'type-body-semibold bg-[var(--color-bg-accent-subtle)] text-[color:var(--color-fg-accent)]'
-          : 'type-body-medium text-[color:var(--color-fg-secondary)]'
+          : 'type-body-medium text-[color:var(--color-fg-secondary)] hover:bg-[var(--color-bg-muted)] focus-visible:bg-[var(--color-bg-muted)]'
       }`}
     >
       <img src={isCurrent ? currentIcon : icon} alt="" width={20} height={20} />
@@ -60,9 +60,9 @@ export function Avatar({ initials }: { initials: string }) {
 
 export function Sidebar({ current }: { current: Page }) {
   return (
-    <aside className="sticky top-0 flex h-screen w-[248px] shrink-0 flex-col gap-[var(--space-800)] overflow-y-auto border-r-[length:var(--border-width-100)] border-[var(--color-border-default)] bg-[var(--color-bg-default)] px-[var(--space-400)] py-[var(--space-600)]">
+    <aside className="sticky top-0 flex h-screen w-[248px] shrink-0 flex-col gap-[var(--space-800)] overflow-y-auto bg-[var(--color-bg-default)] px-[var(--space-400)] py-[var(--space-600)]">
       <div className="flex items-center gap-[var(--space-300)] pl-[var(--space-200)]">
-        <span className="type-heading-h3 flex size-8 items-center justify-center rounded-[var(--radius-200)] bg-[var(--color-bg-accent)] text-[color:var(--color-fg-on-accent)]">
+        <span className="type-heading-h3 neon-glow flex size-8 items-center justify-center rounded-[var(--radius-200)] text-[color:var(--color-fg-on-accent)]">
           T
         </span>
         <span className="type-heading-h2">Trajexo</span>

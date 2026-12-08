@@ -57,9 +57,9 @@ export function VehicleList() {
         ))}
       </div>
 
-      <div className="card overflow-hidden">
+      <div className="card overflow-hidden p-[var(--space-600)]">
         <VehicleTable vehicles={vehicles} />
-        <div className="flex items-center gap-[var(--space-200)] px-[var(--space-400)] py-[var(--space-300)]">
+        <div className="flex items-center gap-[var(--space-200)] pt-[var(--space-400)]">
           <p className="type-caption-regular flex-1 text-[color:var(--color-fg-secondary)]">
             Showing 1 to 8 of 1,248 vehicles
           </p>
